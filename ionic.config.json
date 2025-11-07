@@ -1,0 +1,7 @@
+{
+  "name": "mind-journal",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
